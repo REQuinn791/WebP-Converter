@@ -1,0 +1,4 @@
+Pillow
+rawpy
+pillow-heif
+tkinterdnd2
